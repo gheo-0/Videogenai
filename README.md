@@ -1,2 +1,3 @@
 # Videogenai
 Teks to Video Prompt Generator
+A beautiful, modest Muslim woman wearing an elegant hijab is standing in front of a softly lit background, delivering a serious and heartfelt message to the camera. Her facial expression is calm but intense, with steady eye contact. The lighting is cinematic — warm and focused on her face, with soft bokeh in the background. She uses expressive hand gestures as she speaks. Her hijab is in earthy tones, and her outfit is stylish yet modest. Background is minimal and elegant — indoor studio or soft natural setting. Emotional background music plays gently. Tone is serious, motivational, and respectful. Slow camera movements and close-up shots enhance her expression. Subtitles appear in sync.
